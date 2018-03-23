@@ -1,1 +1,5 @@
-Welcome to the YouBarrageTube wiki!
+## SetUp
+
+* [Google App Cloud]()
+* [DataBase]()
+
