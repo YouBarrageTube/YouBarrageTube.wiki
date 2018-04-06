@@ -10,3 +10,5 @@
 * run commands:
   * npm install
   * node app.js
+
+2. Connect to domain name.
