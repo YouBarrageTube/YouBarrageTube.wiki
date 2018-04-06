@@ -1,6 +1,6 @@
 ## Our Mission:
 
-Create a platform for users to write bullet comments on YouTube videos, and display these comments on the top of the videos. Users can see their own comments and other users' comments floating on the top to videos. This will allow users to be able to share their opinions on every moment of every video and make watching YouTube videos more fun. Users also don't need to slide down the page to see the comments of the video. A simple example would look like the following:
+Barrage means the comments floating on and fly past on the video, it origins from a Japanese video website [Niconico](http://www.nicovideo.jp/). It's now very popular but unfortunately YouTube doesn't have such feature yet. So we are aiming to create a platform for users to write comments on YouTube videos, and display these comments on the top of the videos. Users can see their own comments and other users' comments floating on the top to videos. This will allow users to be able to share their opinions on every moment of every video and make watching YouTube videos more fun. Users also don't need to slide down the page to see the comments of the video. A simple example would look like the following:
 
 ![](https://github.com/ZhenguoChen/YouBarrageTube/blob/master/docs/img/demo.png)
 
@@ -38,7 +38,7 @@ Our project is deployed on AWS. We create a EC2 instance and run our server on i
 
 ## Work Distribution
 
-Generally, Zhenguo and Yuhan are working on backend, deployment and documentation, and Liangjun is working on front end.
+Generally, Zhenguo and Yuhan work on backend, deployment and documentation, and Liangjun works on front end.
 
 ### Iteration 1
 
@@ -50,6 +50,6 @@ Generally, Zhenguo and Yuhan are working on backend, deployment and documentatio
 ### Iteration 2
 
 * We worked on the documentation of HW5 together.
-* Liangjun worked on basic skeleton of the page and the bullet comments effect.
+* Liangjun worked on basic skeleton of the page and the barrage effect.
 * Zhenguo transferred our web app from Google App Agent to AWS and deployed MongoDB.
 * Yuhan worked on endpoints of inserting comments into database and fetching comments from database.
