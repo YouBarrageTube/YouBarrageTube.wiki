@@ -11,4 +11,7 @@
   * npm install
   * node app.js
 
+2. Redirect HTTP request from port 80 to port 3000. `iptables -t nat -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8080
+`
+
 2. Connect to domain name.
