@@ -1,7 +1,5 @@
-## SetUp
+## Deploy
 
-* [Google App Cloud]()
-* [DataBase]()
 1. Setup AWS
 * [create AWS instance](https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-1-d67367ac5171)
 * Login to AWS instance:
