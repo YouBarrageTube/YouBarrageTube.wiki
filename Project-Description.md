@@ -46,4 +46,4 @@ We discussed about the user stories together. Then, Liangjun created a basic for
 
 ### Iteration 2
 
-* During second iteration, Liangjun was working bullet comment effect, Zhenguo transferred our web app from Google App Agent to AWS and deployed MongoDB, and Yuhan worked on the documentation.
+Liangjun was working bullet comment effect, Zhenguo transferred our web app from Google App Agent to AWS and deployed MongoDB, and Yuhan worked on the documentation.
