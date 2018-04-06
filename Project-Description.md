@@ -1,18 +1,18 @@
 ## Our Mission:
 
-Create a platform for users to write bullet comments on YouTube videos, and display these comments on the top of the videos. Users can see their own comments and other users' comments floating on the top to videos. This will allow users to be able to share their opinions on every moment of every video and make watching YouTube videos more fun. A simple example would look like the following:
+Create a platform for users to write bullet comments on YouTube videos, and display these comments on the top of the videos. Users can see their own comments and other users' comments floating on the top to videos. This will allow users to be able to share their opinions on every moment of every video and make watching YouTube videos more fun. Users also don't need to slide down the page to see the comments of the video. A simple example would look like the following:
 
 ![](https://github.com/ZhenguoChen/YouBarrageTube/blob/master/docs/img/demo.png)
 
 ## Technologies
 
-* frontend
+* Frontend
   * Vue.js
-  * HTML
-  * CSS
+  * React
 
-* backend
+* Backend
   * Node.js
+  * Express
   * MongoDB
   * AWS
 
@@ -23,16 +23,16 @@ Our project is deployed on AWS. We create a EC2 instance and run our server on i
 
 ## Design Decisions
 
-We changed from React to Vue.js, because Vue.js can be integrated better with YouTube API. Also, Vue.js provides a better way for us to manipulate CSS animation.
+* We switched from React to Vue.js, because Vue.js can be integrated better with YouTube API. Also, Vue.js provides a better way for us to manipulate CSS animation.
 
-We choose MongoDB, because the data we want to store are simple and straight and MondoDB is convenient to use.
+* We choose MongoDB, because we don't have a high performance requirement so we just pick a easy use one.
 
-We transferred from Google App Agent to AWS, because AWS provides a easy way for us to create instance and configure our environment.
+* We transferred from Google App Agent to AWS, because AWS provides a easy way for us to create instance and configure our environment.
 
 ## Team Coordination Processes
 
 * Stand up meeting every two or three days.
-* A meeting to work on project together and fix some problems.
+* Work on project together after stand up meetings.
 * Sprint planning meeting at the beginning of every iteration.
 * Sprint Retrospective meeting at the end of every iteration.
 
@@ -42,8 +42,14 @@ Generally, Zhenguo and Yuhan are working on backend, deployment and documentatio
 
 ### Iteration 1
 
-We discussed about the user stories together. Then, Liangjun created a basic form for our web app, Zhenguo deployed the form on the Google App Agent, and Yuhan took care of setting up tracking platform and domain name setup.
+* We discussed about the project idea anduser stories together.
+* Liangjun created a basic form for our web app.
+* Zhenguo deployed the form on the Google App Agent.
+* Yuhan took care of setting up tracking platform, inputting user stories and domain name setup.
 
 ### Iteration 2
 
-Liangjun was working bullet comment effect, Zhenguo transferred our web app from Google App Agent to AWS and deployed MongoDB, and Yuhan worked on the documentation.
+* We worked on the documentation of HW5 together.
+* Liangjun worked on basic skeleton of the page and the bullet comments effect.
+* Zhenguo transferred our web app from Google App Agent to AWS and deployed MongoDB.
+* Yuhan worked on endpoints of inserting comments into database and fetching comments from database.
