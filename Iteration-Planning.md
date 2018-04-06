@@ -9,3 +9,35 @@
 * So our velocity: 30*0.25 = **7.5**
 
 ## Iterations Estimated
+
+* We have **32** points of user stories defined in scrum
+* And velocity is **7.5**
+* So we predict we will have 32/7.5=4.2, **5** iterations.
+* Each iteration is 2 weeks, so we break down 5 iterations as below
+
+|Index|Start|End|
+|:---:|:---:|:---:|
+|Iteration 1|3/12/2018|3/23/2018|
+|Iteration 2|3/26/2018|4/6/2018|
+|Iteration 3|4/9/2018|4/21/2018|
+|Iteration 4|4/23/2018|5/4/2018|
+|Iteration 5|5/8/2018|5/18/2018|
+
+## Actual Velocity
+
+### Iteration 1
+Points Completed: **5** (Can't really count because we were working on some preparation works including HW4, so we still used the estimated velocity to plan our tasks)
+
+### Iteration 2
+Points Completed: **7.5**
+
+## Burndown Chart
+
+### Iteration Burndown Chart
+![](https://github.com/ZhenguoChen/YouBarrageTube/blob/master/docs/img/iterationBurndown.png?raw=true)
+
+### Iteration 1 Daily Burndown Chart
+![](https://github.com/ZhenguoChen/YouBarrageTube/blob/master/docs/img/it1Burndown.png?raw=true)
+
+### Iteration 2 Daily Burndown Chart
+![](https://github.com/ZhenguoChen/YouBarrageTube/blob/master/docs/img/it2Burndown.png?raw=true)
