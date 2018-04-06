@@ -16,6 +16,15 @@ Create a platform for users to write bullet comments on YouTube videos, and disp
   * MongoDB
   * AWS
 
+
 ## Deploy
 
 Our project is deployed on AWS. We create a EC2 instance and run our server on it. For more details, go to this [page](https://github.com/ZhenguoChen/YouBarrageTube/wiki/SetUp/_edit).
+
+## Design Decisions
+
+We changed from React to Vue.js, because Vue.js can be integrated better with YouTube API. Also, Vue.js provides a better way for us to manipulate CSS animation.
+
+We choose MongoDB, because the data we want to store are simple and straight and MondoDB is convenient to use.
+
+We transferred from Google App Agent to AWS, because AWS provides a easy way for us to create instance and configure our environment.
