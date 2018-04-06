@@ -28,3 +28,22 @@ We changed from React to Vue.js, because Vue.js can be integrated better with Yo
 We choose MongoDB, because the data we want to store are simple and straight and MondoDB is convenient to use.
 
 We transferred from Google App Agent to AWS, because AWS provides a easy way for us to create instance and configure our environment.
+
+## Team Coordination Processes
+
+* Stand up meeting every two or three days.
+* A meeting to work on project together and fix some problems.
+* Sprint planning meeting at the beginning of every iteration.
+* Sprint Retrospective meeting at the end of every iteration.
+
+## Work Distribution
+
+Generally, Zhenguo and Yuhan are working on backend, deployment and documentation, and Liangjun is working on front end.
+
+### Iteration 1
+
+We discussed about the user stories together. Then, Liangjun created a basic form for our web app, Zhenguo deployed the form on the Google App Agent, and Yuhan took care of setting up tracking platform and domain name setup.
+
+### Iteration 2
+
+* During second iteration, Liangjun was working bullet comment effect, Zhenguo transferred our web app from Google App Agent to AWS and deployed MongoDB, and Yuhan worked on the documentation.
