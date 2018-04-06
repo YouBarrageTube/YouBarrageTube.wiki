@@ -15,3 +15,7 @@ Create a platform for users to write bullet comments on YouTube videos, and disp
   * Node.js
   * MongoDB
   * AWS
+
+## Deploy
+
+Our project is deployed on AWS. We create a EC2 instance and run our server on it. For more details, go to this [page](https://github.com/ZhenguoChen/YouBarrageTube/wiki/SetUp/_edit).
