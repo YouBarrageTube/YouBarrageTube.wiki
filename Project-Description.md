@@ -6,9 +6,12 @@ Create a platform for users to write bullet comments on YouTube videos, and disp
 
 ## Technologies
 
-* Node.js
-* Vue.js
-* HTML
-* CSS
-* MongoDB
-* AWS
+* frontend
+  * Vue.js
+  * HTML
+  * CSS
+
+* backend
+  * Node.js
+  * MongoDB
+  * AWS
