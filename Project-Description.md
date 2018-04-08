@@ -42,7 +42,7 @@ Generally, Zhenguo and Yuhan work on backend, deployment and documentation, and 
 
 ### Iteration 1
 
-* We discussed about the project idea anduser stories together.
+* We discussed about the project idea and user stories together. Everyone is involved in coming up with the user stories.
 * Liangjun created a basic form for our web app.
 * Zhenguo deployed the form on the Google App Agent.
 * Yuhan took care of setting up tracking platform, inputting user stories and domain name setup.
