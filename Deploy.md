@@ -6,7 +6,8 @@
   * copy youbarragetube.pem to `.ssh/`
   * run command to login to aws instance: `ssh -i "youbarragetube.pem" ubuntu@ec2-18-219-204-37.us-east-2.compute.amazonaws.com`
 * [git clone from github repo in AWS](https://help.github.com/articles/connecting-to-github-with-ssh/)
-* [instill mongodb](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-16-04)
+* [install mongodb](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-16-04)
+* run mongodb: `brew services start mongodb`
 * run commands:
   * npm install
   * node app.js
