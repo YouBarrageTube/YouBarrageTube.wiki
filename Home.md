@@ -8,8 +8,8 @@ Our homepage: [__youbarragetube.com__](http://youbarragetube.com)
 ## Scrum
 * [Tracking Software](https://tree.taiga.io/project/yuhanl1n-youbarragetube/)
 * [Iteration Planning](https://github.com/ZhenguoChen/YouBarrageTube/wiki/Iteration-Planning)
-* [Team Coordinating]()
-* [Member Contribution]()
+* [Team Coordinating](https://github.com/ZhenguoChen/YouBarrageTube/wiki/Team-Coordinating)
+* [Members Contribution](https://github.com/ZhenguoChen/YouBarrageTube/wiki/Members-Contribution)
 
 ## Documentation
 * [Backend API Swagger](https://app.swaggerhub.com/apis/youbarragetube/youbarragetube_v1/1.0.0#/video/get_video_search)
