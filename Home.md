@@ -1,5 +1,5 @@
 ## Overview
-YouBarrageTube is a website that users can submit, view, and add commentary subtitles on YouTube videos.
+YouBarrageTube is a website that users can add and view commentary subtitles on YouTube videos.
 
 Our homepage: [_youbarragetube.com_](http://youbarragetube.com)
 
