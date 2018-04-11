@@ -1,6 +1,6 @@
 ## Our Mission:
 
-Barrage means the comments floating on and fly past on the video, it origins from a Japanese video website [Niconico](http://www.nicovideo.jp/). It's now very popular but unfortunately YouTube doesn't have such feature yet. So we are aiming to create a platform for users to write comments on YouTube videos, and display these comments on the top of the videos. Users can see their own comments and other users' comments floating on the top to videos. This will allow users to be able to share their opinions on every moment of every video and make watching YouTube videos more fun. Users also don't need to slide down the page to see the comments of the video. A simple example would look like the following:
+Barrage means the commentary subtitles floating on and fly past on the video, it origins from a Japanese video website [Niconico](http://www.nicovideo.jp/). It's now very popular but unfortunately YouTube doesn't have such feature yet. So we are aiming to create a platform for users to write comments on YouTube videos, and display these comments on the top of the videos. Users can see their own comments and other users' comments floating on the top to videos. This will allow users to be able to share their opinions on every moment of every video and make watching YouTube videos more fun. Users also don't need to slide down the page to see the comments of the video. A simple example would look like the following:
 
 ![](https://github.com/ZhenguoChen/YouBarrageTube/blob/master/docs/img/demo.png)
 
