@@ -1,5 +1,5 @@
 ## Overview
-YouBarrageTube is a platform that allow users to add and watch barrage to YouTube videos.
+YouBarrageTube is a website that users can submit, view, and add commentary subtitles on YouTube videos.
 
 Our homepage: [_youbarragetube.com_](http://youbarragetube.com)
 
