@@ -1,1 +1,0 @@
-https://app.swaggerhub.com/apis/youbarragetube/youbarragetube_v1/1.0.0#/video/get_video_search
