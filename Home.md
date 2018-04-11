@@ -1,7 +1,7 @@
 ## Overview
 YouBarrageTube is a platform that allow users to add and watch barrage to YouTube videos.
 
-Our homepage: [__youbarragetube.com__](http://youbarragetube.com)
+Our homepage: [_youbarragetube.com_](http://youbarragetube.com)
 
 [For more project details](https://github.com/ZhenguoChen/YouBarrageTube/wiki/Project-Description)
 
