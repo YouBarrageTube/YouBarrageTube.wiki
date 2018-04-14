@@ -12,5 +12,6 @@ Our homepage: [_youbarragetube.com_](http://youbarragetube.com)
 * [Members Contribution](https://github.com/ZhenguoChen/YouBarrageTube/wiki/Members-Contribution)
 
 ## Documentation
+* [Test Cases](https://github.com/ZhenguoChen/YouBarrageTube/wiki/Test-Cases)
 * [Backend API Swagger](https://app.swaggerhub.com/apis/youbarragetube/youbarragetube_v1/1.0.0)
 * [AWS Deployment](https://github.com/ZhenguoChen/YouBarrageTube/wiki/Deploy-on-AWS)
