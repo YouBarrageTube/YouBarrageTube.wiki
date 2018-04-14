@@ -28,7 +28,6 @@ Test result output in terminal:
     ✓ should return 200 status code if with complete parameters
     ✓ should return 400 status code if videoId missing
     ✓ should return 400 status code if comment missing
-400
     ✓ should return 400 status code if videoTime missing
 ```
 Test report:
