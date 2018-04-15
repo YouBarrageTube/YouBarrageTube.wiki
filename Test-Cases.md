@@ -14,7 +14,7 @@ mocha comment.test.js video.test.js --reporter mochawesome
 
 ## Result
 **16/16** test cases passing. 
-Test report can be view at `server/test/mochawesome-report/mochawesome.html`
+Test report can be view at `server/test/mochawesome-report/mochawesome.html`(or [click here](mochawesome.html))
 ### Comment APIs Group
 **6/6** test cases passing.
 
