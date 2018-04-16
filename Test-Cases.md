@@ -21,7 +21,7 @@ Test report can be view at `server/test/mochawesome-report/mochawesome.html`(or 
 Tests on APIs for inserting and fetching comments of the video.
 
 Test result output in terminal:
-```
+```zsh
   Comment APIs
     ✓ should return 200 status code if with VideoID
     ✓ should return 400 status code if without VideoId
@@ -39,7 +39,7 @@ Test report:
 
 Tests on APIs for getting popular videos, searching videos by keyword and getting videos with most comments.
 Test result output in terminal:
-```
+```zsh
 Video APIs
     ✓ should return 200 status code and 10 video results if without resultNum (142ms)
     ✓ should return 200 status code and 20 video results if resultNum is 20 (281ms)
