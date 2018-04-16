@@ -59,7 +59,7 @@ Video APIs
 ```
 Test report:
 
-![](https://github.com/ZhenguoChen/YouBarrageTube/blob/related_video/docs/img/testreport1.jpeg)
+![](https://github.com/ZhenguoChen/YouBarrageTube/blob/related_video/docs/img/testreport2.jpeg)
 
 
 
