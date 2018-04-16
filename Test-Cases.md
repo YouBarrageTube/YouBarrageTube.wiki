@@ -32,7 +32,7 @@ Test result output in terminal:
 ```
 Test report:
 
-![](https://github.com/ZhenguoChen/YouBarrageTube/blob/test_cases/docs/img/testreport1.jpeg)
+![](https://github.com/ZhenguoChen/YouBarrageTube/blob/related_video/docs/img/testreport1.jpeg)
 
 ### Video APIs Group
 **15/15** test cases passing.
@@ -59,7 +59,7 @@ Video APIs
 ```
 Test report:
 
-![](https://github.com/ZhenguoChen/YouBarrageTube/blob/test_cases/docs/img/testreport2.jpeg)
+![](https://github.com/ZhenguoChen/YouBarrageTube/blob/related_video/docs/img/testreport1.jpeg)
 
 
 
