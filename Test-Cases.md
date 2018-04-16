@@ -5,7 +5,7 @@ We used [mocha](https://www.npmjs.com/package/mocha) and [chai](https://www.npmj
 ## Usage
 In the project directory, type following commands to invoke the unit tests:
 ```bash
-npm install mocha mochawesome --global
+npm install mocha mochawesome chai chai-http --global
 cd server
 node app.js &
 cd test
