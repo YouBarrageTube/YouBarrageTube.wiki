@@ -1,6 +1,6 @@
 # Test Cases
 ## Overview
-We used [mocha](https://www.npmjs.com/package/mocha) and [chai](https://www.npmjs.com/package/chai as our testing frameworks, and [mochawesome](http://adamgruber.github.io/mochawesome/)as our test report generator. We created 21 test cases totally, 6 for the comment APIs testing and the rest 15 for the video APIs testing. Basically these test cases will comprehensively test the APIs' responses in different condition.
+We used [mocha](https://www.npmjs.com/package/mocha) and [chai](https://www.npmjs.com/package/chai) as our testing frameworks, and [mochawesome](http://adamgruber.github.io/mochawesome/)as our test report generator. We created 21 test cases totally, 6 for the comment APIs testing and the rest 15 for the video APIs testing. Basically these test cases will comprehensively test the APIs' responses in different condition.
 
 ## Usage
 In the project directory, type following commands to invoke the unit tests:
