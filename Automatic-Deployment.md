@@ -1,4 +1,4 @@
-# Auto Deployment
+# Automatic Deployment
 This repo has set up a push event webhook, which means when there's a new push, the server will automatically pull the latest version and run on it. Also, the sever has ensured the process of this webhook listener and the real website will not be killed by using [forever](https://github.com/foreverjs/forever) module.
 
 ## deploy.js file
