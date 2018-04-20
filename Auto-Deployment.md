@@ -1,7 +1,7 @@
 # Auto Deployment
 This repo has set up a push event webhook, which means when there's a new push, the server will automatically pull the latest version and run on it. Also, the sever has ensured the process of this webhook listener and the real website will not be killed by using [forever](https://github.com/foreverjs/forever) module.
 
-##deploy.js file
+## deploy.js file
 
 ```node
 var http = require('http');
@@ -48,8 +48,9 @@ handler.on('issues', function (event) {
     event.payload.issue.number,
     event.payload.issue.title)
 });
-
+```
 ## deploy.sh file
+
 ```bash
 cd ../..
 git reset --hard
