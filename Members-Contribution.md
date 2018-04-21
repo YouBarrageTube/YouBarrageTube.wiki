@@ -1,6 +1,5 @@
 ## Members Contribution
 
-Generally, Zhenguo and Yuhan work on backend, deployment and documentation, and Liangjun works on front end.
 
 ### Iteration 1
 
@@ -15,3 +14,9 @@ Generally, Zhenguo and Yuhan work on backend, deployment and documentation, and 
 * Liangjun worked on basic skeleton of the page and the barrage effect.
 * Zhenguo transferred our web app from Google App Agent to AWS and deployed MongoDB.
 * Yuhan worked on endpoints of inserting comments into database and fetching comments from database.
+
+### Iteration 3
+* We published tons of new features this iteration.
+* Liangjun worked on improvement of the video player, including adding a progress bar and a list of comments.
+* Zhenguo created the homepage, search page and related videos blocks.
+* Yuhan worked on backend APIs and created test cases. 
