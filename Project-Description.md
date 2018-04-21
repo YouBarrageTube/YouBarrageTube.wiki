@@ -20,7 +20,7 @@ Barrage means the commentary subtitles floating on and fly past on the video, it
 
 ## Deploy
 
-Our project is deployed on AWS. We create a EC2 instance and run our server on it. For more details, go to this [page](https://github.com/ZhenguoChen/YouBarrageTube/wiki/SetUp/_edit).
+Our project is deployed on AWS. We create a EC2 instance and run our server on it. For more details, go to this [page](https://github.com/ZhenguoChen/YouBarrageTube/wiki/SetUp/_edit). We also set up auto deployment on this repo, normally the server will always run on the latest master branch.
 
 ## Design Decisions
 
