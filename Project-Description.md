@@ -4,6 +4,13 @@ Barrage means the commentary subtitles floating on and fly past on the video, it
 
 ![](https://github.com/ZhenguoChen/YouBarrageTube/blob/master/docs/img/demo.png)
 
+## What We've Achieved
+
+### Updated on Iteration 3:
+We made great progress on this iteration! The skeleton of the website has been created, all of the core functions are usable. Basically, you can click any videos on the home page or search the videos by keywords, watching the selected YouTube video while adding and viewing the commentary subtitles.
+
+You can try watching [Avengers Infinity War Trailer](http://youbarragetube.com/#/videos/A0D1h30kXlI), which is currently the video with most comments on our website, for a complete barrage experience.
+
 ## Technologies
 
 * Frontend
