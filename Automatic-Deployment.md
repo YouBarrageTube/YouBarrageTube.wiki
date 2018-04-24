@@ -55,4 +55,5 @@ handler.on('issues', function (event) {
 cd ../..
 git reset --hard
 git pull
+forever restart 1
 ```
