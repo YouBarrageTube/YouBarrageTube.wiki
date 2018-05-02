@@ -34,7 +34,12 @@ Points Completed: **7.5**
 ### Iteration 3
 Points Completed: **9**
 
-(We are supposed to plan our work based the previous iteration's velocity, but since we didn't wort too much on spring break during last iteration and try to finish our project before our graduation, we decided to improve velocity of this iteration)
+(We are supposed to plan our work based the previous iteration's velocity, but since we didn't wort too much on spring break during the last iteration and try to finish our project before our graduation, we decided to improve velocity of this iteration)
+
+### Iteration 4
+Points Completed: **5**
+
+(This was a shorter, 8-days long iteration)
 
 ## Burndown Chart
 
@@ -49,3 +54,7 @@ Points Completed: **9**
 
 ### Iteration 3 Daily Burndown Chart
 ![](https://github.com/ZhenguoChen/YouBarrageTube/blob/master/docs/img/it3Burndown.png?raw=true)
+
+### Iteration 4 Daily Burndown Chart
+![](https://github.com/ZhenguoChen/YouBarrageTube/blob/master/docs/img/it4Burndown.png?raw=true)
+
