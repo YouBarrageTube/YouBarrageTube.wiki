@@ -3,7 +3,7 @@ YouBarrageTube is a website for people adding and viewing commentary subtitles o
 
 Our homepage: [_youbarragetube.com_](http://youbarragetube.com)
 
-[For more project details](https://github.com/ZhenguoChen/YouBarrageTube/wiki/Project-Description)
+[For more project details](https://github.com/ZhenguoChen/YouBarrageTube/wiki/Project-Description) | [Project Acheivement by Iterations](https://github.com/YouBarrageTube/YouBarrageTube/wiki/Project-Achievement)
 
 ## Scrum
 * [Tracking Software](https://tree.taiga.io/project/yuhanl1n-youbarragetube/)
